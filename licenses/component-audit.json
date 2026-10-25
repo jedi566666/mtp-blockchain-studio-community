@@ -1,0 +1,1031 @@
+[
+  {
+    "name": "@adraffy/ens-normalize",
+    "version": "1.11.1",
+    "holder": "Copyright (c) 2021 Andrew Raffensperger",
+    "license": "MIT",
+    "source": "https://github.com/adraffy/ens-normalize.js",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@adraffy__ens-normalize/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@adraffy/ens-normalize",
+    "dependencies": {}
+  },
+  {
+    "name": "@noble/ciphers",
+    "version": "1.3.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com) ; Copyright (c) 2016 Thomas Pornin <pornin@bolet.org>",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-ciphers",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@noble__ciphers/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@noble/ciphers",
+    "dependencies": {}
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.2.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-curves",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@noble__curves/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@noble/curves",
+    "dependencies": {
+      "@noble/hashes": "1.3.2"
+    }
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.3.2",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-hashes",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@noble__hashes/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@noble/hashes",
+    "dependencies": {}
+  },
+  {
+    "name": "@nomicfoundation/edr",
+    "version": "0.24.0",
+    "holder": "Copyright (c) 2021 Nomic Foundation. The solidity tests feature of this work ; copyright (c) 2021 Georgios Konstantopoulos. Documentation for the solidity",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/edr",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@nomicfoundation__edr/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICES_RECONCILED_WINDOWS_BUILD_GRAPH",
+    "path": "node_modules/@nomicfoundation/edr",
+    "dependencies": {
+      "@nomicfoundation/edr-darwin-arm64": "0.24.0",
+      "@nomicfoundation/edr-darwin-x64": "0.24.0",
+      "@nomicfoundation/edr-linux-arm64-gnu": "0.24.0",
+      "@nomicfoundation/edr-linux-arm64-musl": "0.24.0",
+      "@nomicfoundation/edr-linux-x64-gnu": "0.24.0",
+      "@nomicfoundation/edr-linux-x64-musl": "0.24.0",
+      "@nomicfoundation/edr-win32-x64-msvc": "0.24.0"
+    }
+  },
+  {
+    "name": "@nomicfoundation/edr-win32-x64-msvc",
+    "version": "0.24.0",
+    "holder": "Copyright (c) 2021 Nomic Foundation. The solidity tests feature of this work ; copyright (c) 2021 Georgios Konstantopoulos. Documentation for the solidity",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/edr",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/native/EDR-0.24.0-LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICES_RECONCILED_WINDOWS_BUILD_GRAPH",
+    "path": "node_modules/@nomicfoundation/edr-win32-x64-msvc",
+    "dependencies": {}
+  },
+  {
+    "name": "@nomicfoundation/hardhat-errors",
+    "version": "3.1.4",
+    "holder": "Copyright (c) 2024 Nomic Foundation",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/hardhat",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@nomicfoundation__hardhat-errors/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@nomicfoundation/hardhat-errors",
+    "dependencies": {
+      "@nomicfoundation/hardhat-utils": "^5.1.0"
+    }
+  },
+  {
+    "name": "@nomicfoundation/hardhat-utils",
+    "version": "5.1.0",
+    "holder": "Copyright (c) 2024 Nomic Foundation",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/hardhat",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@nomicfoundation__hardhat-utils/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@nomicfoundation/hardhat-utils",
+    "dependencies": {
+      "@streamparser/json-node": "^0.0.26",
+      "env-paths": "^4.0.0",
+      "ethereum-cryptography": "^3.0.0",
+      "fast-equals": "^6.0.0",
+      "json-stream-stringify": "^3.1.7",
+      "micro-eth-signer": "^0.19.0",
+      "rfdc": "^1.3.1",
+      "undici": "^7.29.0"
+    }
+  },
+  {
+    "name": "@nomicfoundation/hardhat-vendored",
+    "version": "3.0.4",
+    "holder": "Copyright (c) 2025 Nomic Foundation",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/hardhat",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@nomicfoundation__hardhat-vendored/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@nomicfoundation/hardhat-vendored",
+    "dependencies": {}
+  },
+  {
+    "name": "@nomicfoundation/hardhat-zod-utils",
+    "version": "3.0.8",
+    "holder": "Copyright (c) 2024 Nomic Foundation",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/hardhat",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@nomicfoundation__hardhat-zod-utils/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@nomicfoundation/hardhat-zod-utils",
+    "dependencies": {
+      "@nomicfoundation/hardhat-errors": "^3.0.13",
+      "@nomicfoundation/hardhat-utils": "^5.0.0"
+    }
+  },
+  {
+    "name": "@openzeppelin/contracts",
+    "version": "5.6.1",
+    "holder": "Copyright (c) 2016-2026 Zeppelin Group Ltd",
+    "license": "MIT",
+    "source": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/OpenZeppelin-LICENSE.txt"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@openzeppelin/contracts",
+    "dependencies": {}
+  },
+  {
+    "name": "@scure/base",
+    "version": "1.2.6",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/scure-base",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__base/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/base",
+    "dependencies": {}
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.9.7",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-curves",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__bip32__node_modules__@noble__curves/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/bip32/node_modules/@noble/curves",
+    "dependencies": {
+      "@noble/hashes": "1.8.0"
+    }
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-hashes",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__bip32__node_modules__@noble__hashes/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/bip32/node_modules/@noble/hashes",
+    "dependencies": {}
+  },
+  {
+    "name": "@scure/bip32",
+    "version": "1.7.0",
+    "holder": "Copyright (c) 2022 Patricio Palladino, Paul Miller (paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/scure-bip32",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__bip32/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/bip32",
+    "dependencies": {
+      "@noble/curves": "~1.9.0",
+      "@noble/hashes": "~1.8.0",
+      "@scure/base": "~1.2.5"
+    }
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-hashes",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__bip39__node_modules__@noble__hashes/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/bip39/node_modules/@noble/hashes",
+    "dependencies": {}
+  },
+  {
+    "name": "@scure/bip39",
+    "version": "1.6.0",
+    "holder": "Copyright (c) 2022 Patricio Palladino, Paul Miller (paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/scure-bip39",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@scure__bip39/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@scure/bip39",
+    "dependencies": {
+      "@noble/hashes": "~1.8.0",
+      "@scure/base": "~1.2.5"
+    }
+  },
+  {
+    "name": "@sentry/core",
+    "version": "9.47.2",
+    "holder": "Copyright (c) 2019 Functional Software, Inc. dba Sentry",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/@sentry/core/9.47.2",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@sentry__core/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@sentry/core",
+    "dependencies": {}
+  },
+  {
+    "name": "@streamparser/json",
+    "version": "0.0.26",
+    "holder": "Copyright (c) 2020 Juanjo Diaz",
+    "license": "MIT",
+    "source": "https://github.com/juanjoDiaz/streamparser-json",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@streamparser__json/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@streamparser/json",
+    "dependencies": {}
+  },
+  {
+    "name": "@streamparser/json-node",
+    "version": "0.0.26",
+    "holder": "Copyright (c) 2020 Juanjo Diaz",
+    "license": "MIT",
+    "source": "https://github.com/juanjoDiaz/streamparser-json",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@streamparser__json-node/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@streamparser/json-node",
+    "dependencies": {
+      "@streamparser/json": "^0.0.26"
+    }
+  },
+  {
+    "name": "@types/node",
+    "version": "22.7.5",
+    "holder": "Copyright (c) Microsoft Corporation.",
+    "license": "MIT",
+    "source": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__@types__node/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/@types/node",
+    "dependencies": {
+      "undici-types": "~6.19.2"
+    }
+  },
+  {
+    "name": "adm-zip",
+    "version": "0.6.1",
+    "holder": "Copyright (c) 2012 Another-D-Mention Software and other contributors",
+    "license": "MIT",
+    "source": "https://github.com/cthackers/adm-zip",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__adm-zip/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/adm-zip",
+    "dependencies": {}
+  },
+  {
+    "name": "aes-js",
+    "version": "4.0.0-beta.5",
+    "holder": "Copyright (c) 2022 Richard Moore",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/aes-js/4.0.0-beta.5",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__aes-js/LICENSE.txt"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/aes-js",
+    "dependencies": {}
+  },
+  {
+    "name": "ansi-colors",
+    "version": "4.1.3",
+    "holder": "Copyright (c) 2015-present, Brian Woodward.",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/ansi-colors/4.1.3",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ansi-colors/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ansi-colors",
+    "dependencies": {}
+  },
+  {
+    "name": "ansi-regex",
+    "version": "5.0.1",
+    "holder": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/ansi-regex/5.0.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ansi-regex/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ansi-regex",
+    "dependencies": {}
+  },
+  {
+    "name": "chokidar",
+    "version": "5.0.0",
+    "holder": "Copyright (c) 2012 Paul Miller (https://paulmillr.com), Elan Shanker",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/chokidar",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__chokidar/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/chokidar",
+    "dependencies": {
+      "readdirp": "^5.0.0"
+    }
+  },
+  {
+    "name": "command-exists",
+    "version": "1.2.9",
+    "holder": "Copyright (c) 2014 Matthew Conlen",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/command-exists/1.2.9",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__command-exists/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/command-exists",
+    "dependencies": {}
+  },
+  {
+    "name": "commander",
+    "version": "8.3.0",
+    "holder": "Copyright (c) 2011 TJ Holowaychuk <tj@vision-media.ca>",
+    "license": "MIT",
+    "source": "https://github.com/tj/commander.js",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__commander/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/commander",
+    "dependencies": {}
+  },
+  {
+    "name": "enquirer",
+    "version": "2.4.1",
+    "holder": "Copyright (c) 2016-present, Jon Schlinkert.",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/enquirer/2.4.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__enquirer/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/enquirer",
+    "dependencies": {
+      "ansi-colors": "^4.1.1",
+      "strip-ansi": "^6.0.1"
+    }
+  },
+  {
+    "name": "env-paths",
+    "version": "4.0.0",
+    "holder": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/env-paths/4.0.0",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__env-paths/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/env-paths",
+    "dependencies": {
+      "is-safe-filename": "^0.1.0"
+    }
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.9.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-curves",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ethereum-cryptography__node_modules__@noble__curves/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ethereum-cryptography/node_modules/@noble/curves",
+    "dependencies": {
+      "@noble/hashes": "1.8.0"
+    }
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-hashes",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ethereum-cryptography__node_modules__@noble__hashes/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ethereum-cryptography/node_modules/@noble/hashes",
+    "dependencies": {}
+  },
+  {
+    "name": "ethereum-cryptography",
+    "version": "3.2.0",
+    "holder": "Copyright (c) 2021 Patricio Palladino, Paul Miller, ethereum-cryptography contributors",
+    "license": "MIT",
+    "source": "https://github.com/ethereum/js-ethereum-cryptography",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ethereum-cryptography/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ethereum-cryptography",
+    "dependencies": {
+      "@noble/ciphers": "1.3.0",
+      "@noble/curves": "1.9.0",
+      "@noble/hashes": "1.8.0",
+      "@scure/bip32": "1.7.0",
+      "@scure/bip39": "1.6.0"
+    }
+  },
+  {
+    "name": "ethers",
+    "version": "6.17.0",
+    "holder": "Copyright (c) 2016-2025 Richard Moore",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/ethers/6.17.0",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ethers/LICENSE.md"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ethers",
+    "dependencies": {
+      "@adraffy/ens-normalize": "1.11.1",
+      "@noble/curves": "1.2.0",
+      "@noble/hashes": "1.3.2",
+      "@types/node": "22.7.5",
+      "aes-js": "4.0.0-beta.5",
+      "tslib": "2.7.0",
+      "ws": "8.21.0"
+    }
+  },
+  {
+    "name": "fast-equals",
+    "version": "6.2.1",
+    "holder": "Copyright (c) 2025 Tony Quetano",
+    "license": "MIT",
+    "source": "https://github.com/planttheidea/fast-equals",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__fast-equals/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/fast-equals",
+    "dependencies": {}
+  },
+  {
+    "name": "follow-redirects",
+    "version": "1.16.1",
+    "holder": "Copyright 2014–present Olivier Lalonde <olalonde@gmail.com>, James Talmage <james@talmage.io>, Ruben Verborgh",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/follow-redirects/1.16.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__follow-redirects/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/follow-redirects",
+    "dependencies": {}
+  },
+  {
+    "name": "semver",
+    "version": "7.8.5",
+    "holder": "Copyright (c) Isaac Z. Schlueter and Contributors",
+    "license": "ISC",
+    "source": "https://github.com/npm/node-semver",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__hardhat__node_modules__semver/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/hardhat/node_modules/semver",
+    "dependencies": {}
+  },
+  {
+    "name": "ws",
+    "version": "8.22.0",
+    "holder": "Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com> ; Copyright (c) 2013 Arnout Kazemier and contributors ; Copyright (c) 2016 Luigi Pinca and contributors",
+    "license": "MIT",
+    "source": "https://github.com/websockets/ws",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__hardhat__node_modules__ws/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/hardhat/node_modules/ws",
+    "dependencies": {}
+  },
+  {
+    "name": "hardhat",
+    "version": "3.21.0",
+    "holder": "Copyright (c) 2024 Nomic Foundation",
+    "license": "MIT",
+    "source": "https://github.com/NomicFoundation/hardhat",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__hardhat/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/hardhat",
+    "dependencies": {
+      "@nomicfoundation/edr": "0.24.0",
+      "@nomicfoundation/hardhat-errors": "^3.1.3",
+      "@nomicfoundation/hardhat-utils": "^5.1.0",
+      "@nomicfoundation/hardhat-vendored": "^3.0.4",
+      "@nomicfoundation/hardhat-zod-utils": "^3.0.5",
+      "@nomicfoundation/solidity-analyzer": "^0.1.1",
+      "@sentry/core": "^9.4.0",
+      "adm-zip": "^0.6.0",
+      "chokidar": "^5.0.0",
+      "enquirer": "^2.3.0",
+      "ethereum-cryptography": "^3.0.0",
+      "micro-eth-signer": "^0.19.0",
+      "p-map": "^7.0.6",
+      "resolve.exports": "^2.0.3",
+      "semver": "^7.8.5",
+      "tsx": "^4.23.1",
+      "ws": "^8.21.1",
+      "zod": "^3.23.8"
+    }
+  },
+  {
+    "name": "is-safe-filename",
+    "version": "0.1.1",
+    "holder": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/is-safe-filename/0.1.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__is-safe-filename/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/is-safe-filename",
+    "dependencies": {}
+  },
+  {
+    "name": "js-sha3",
+    "version": "0.8.0",
+    "holder": "Copyright 2015-2018 Chen, Yi-Cyuan",
+    "license": "MIT",
+    "source": "https://github.com/emn178/js-sha3",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__js-sha3/LICENSE.txt"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/js-sha3",
+    "dependencies": {}
+  },
+  {
+    "name": "json-stream-stringify",
+    "version": "3.1.7",
+    "holder": "Copyright (c) 2016 Faleij <faleij@gmail.com>",
+    "license": "MIT",
+    "source": "https://github.com/Faleij/json-stream-stringify",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__json-stream-stringify/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/json-stream-stringify",
+    "dependencies": {}
+  },
+  {
+    "name": "memorystream",
+    "version": "0.3.1",
+    "holder": "Copyright (C) 2011 Dmitry Nizovtsev",
+    "license": "MIT",
+    "source": "https://github.com/JSBizon/node-memorystream",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__memorystream/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/memorystream",
+    "dependencies": {}
+  },
+  {
+    "name": "@noble/ciphers",
+    "version": "2.2.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com) ; Copyright (c) 2016 Thomas Pornin <pornin@bolet.org>",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-ciphers",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-eth-signer__node_modules__@noble__ciphers/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-eth-signer/node_modules/@noble/ciphers",
+    "dependencies": {}
+  },
+  {
+    "name": "@noble/curves",
+    "version": "2.2.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-curves",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-eth-signer__node_modules__@noble__curves/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-eth-signer/node_modules/@noble/curves",
+    "dependencies": {
+      "@noble/hashes": "2.2.0"
+    }
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.2.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/noble-hashes",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-eth-signer__node_modules__@noble__hashes/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-eth-signer/node_modules/@noble/hashes",
+    "dependencies": {}
+  },
+  {
+    "name": "micro-eth-signer",
+    "version": "0.19.0",
+    "holder": "Copyright (c) 2021 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/micro-eth-signer",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-eth-signer/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-eth-signer",
+    "dependencies": {
+      "@noble/ciphers": "2.2.0",
+      "@noble/curves": "2.2.0",
+      "@noble/hashes": "2.2.0",
+      "micro-packed": "0.9.0"
+    }
+  },
+  {
+    "name": "@scure/base",
+    "version": "2.2.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/scure-base",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-packed__node_modules__@scure__base/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-packed/node_modules/@scure/base",
+    "dependencies": {}
+  },
+  {
+    "name": "micro-packed",
+    "version": "0.9.0",
+    "holder": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/micro-packed",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__micro-packed/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/micro-packed",
+    "dependencies": {
+      "@scure/base": "~2.2.0"
+    }
+  },
+  {
+    "name": "p-map",
+    "version": "7.1.1",
+    "holder": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/p-map/7.1.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__p-map/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/p-map",
+    "dependencies": {}
+  },
+  {
+    "name": "readdirp",
+    "version": "5.1.1",
+    "holder": "Copyright (c) 2012-2019 Thorsten Lorenz, Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://github.com/paulmillr/readdirp",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__readdirp/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/readdirp",
+    "dependencies": {}
+  },
+  {
+    "name": "resolve.exports",
+    "version": "2.0.4",
+    "holder": "Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/resolve.exports/2.0.4",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__resolve.exports/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/resolve.exports",
+    "dependencies": {}
+  },
+  {
+    "name": "rfdc",
+    "version": "1.4.1",
+    "holder": "Copyright 2019 \"David Mark Clements <david.mark.clements@gmail.com>\"",
+    "license": "MIT",
+    "source": "https://github.com/davidmarkclements/rfdc",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__rfdc/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/rfdc",
+    "dependencies": {}
+  },
+  {
+    "name": "semver",
+    "version": "5.7.2",
+    "holder": "Copyright (c) Isaac Z. Schlueter and Contributors",
+    "license": "ISC",
+    "source": "https://github.com/npm/node-semver",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__semver/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/semver",
+    "dependencies": {}
+  },
+  {
+    "name": "solc",
+    "version": "0.8.38",
+    "holder": "Copyright (c) 2016",
+    "license": "MIT",
+    "source": "https://github.com/ethereum/solc-js",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__solc/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/solc",
+    "dependencies": {
+      "command-exists": "^1.2.8",
+      "commander": "^8.1.0",
+      "follow-redirects": "^1.12.1",
+      "js-sha3": "0.8.0",
+      "memorystream": "^0.3.1",
+      "semver": "^5.5.0",
+      "tmp": "0.2.6"
+    }
+  },
+  {
+    "name": "strip-ansi",
+    "version": "6.0.1",
+    "holder": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/strip-ansi/6.0.1",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__strip-ansi/license"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/strip-ansi",
+    "dependencies": {
+      "ansi-regex": "^5.0.1"
+    }
+  },
+  {
+    "name": "tmp",
+    "version": "0.2.7",
+    "holder": "Copyright (c) 2014 KARASZI István",
+    "license": "MIT",
+    "source": "https://github.com/raszi/node-tmp",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__tmp/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/tmp",
+    "dependencies": {}
+  },
+  {
+    "name": "tslib",
+    "version": "2.7.0",
+    "holder": "Copyright (c) Microsoft Corporation.",
+    "license": "0BSD",
+    "source": "https://github.com/Microsoft/tslib",
+    "obligations": "Texte 0BSD conservé ; pas de condition d’attribution ajoutée.",
+    "notices": [
+      "licenses/npm/node_modules__tslib/CopyrightNotice.txt",
+      "licenses/npm/node_modules__tslib/LICENSE.txt"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/tslib",
+    "dependencies": {}
+  },
+  {
+    "name": "undici",
+    "version": "7.30.1",
+    "holder": "Copyright (c) Matteo Collina and Undici contributors",
+    "license": "MIT",
+    "source": "https://github.com/nodejs/undici",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__undici/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/undici",
+    "dependencies": {}
+  },
+  {
+    "name": "undici-types",
+    "version": "6.19.8",
+    "holder": "Copyright (c) Matteo Collina and Undici contributors",
+    "license": "MIT",
+    "source": "https://github.com/nodejs/undici",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__undici-types/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/undici-types",
+    "dependencies": {}
+  },
+  {
+    "name": "ws",
+    "version": "8.21.0",
+    "holder": "Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com> ; Copyright (c) 2013 Arnout Kazemier and contributors ; Copyright (c) 2016 Luigi Pinca and contributors",
+    "license": "MIT",
+    "source": "https://github.com/websockets/ws",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__ws/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/ws",
+    "dependencies": {}
+  },
+  {
+    "name": "zod",
+    "version": "4.6.6",
+    "holder": "Copyright (c) 2025 Colin McDonnell",
+    "license": "MIT",
+    "source": "https://github.com/colinhacks/zod",
+    "obligations": "Conserver les copyrights et le texte de permission/licence applicables.",
+    "notices": [
+      "licenses/npm/node_modules__zod/LICENSE"
+    ],
+    "compatibility": "Permissive : pas d’incompatibilité identifiée avec le code MTP Apache-2.0 ; aucune relicence du composant.",
+    "status": "NOTICE_PRESENT",
+    "path": "node_modules/zod",
+    "dependencies": {}
+  }
+]

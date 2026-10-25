@@ -1,0 +1,7 @@
+MTP Blockchain Studio Community V3.1 Release Candidate (0.3.1-rc.2)
+Copyright 2026 Montpellier ECU.
+
+Le code propre MTP, l'interface et les scripts propres sont sous Apache License 2.0 (LICENSE), sur la base de la confirmation du commanditaire consignée dans RIGHTS_CONFIRMATION.md. Le modèle Solidity généré et ses imports OpenZeppelin restent MIT.
+Le compilateur Solidity 0.8.38 est un outil distinct GPL-3.0-or-later, appelé par sa commande standard JSON ; sa licence complète et ses sources sont incluses (COMPILER_SOURCE.md). Les dépendances, bibliothèques natives et runtimes conservent leurs licences, attributions et conditions ; ils ne sont pas relicenciés sous Apache. Voir THIRD_PARTY_LICENSES.md et licenses/.
+Les ressources de marque ont une autorisation distincte de redistribution dans le logiciel ; voir TRADEMARK_POLICY.md. Apache-2.0 ne concède pas les marques comme signes d'approbation.
+Candidat privé, sans autorisation de publication. Ce NOTICE ne modifie ni LICENSE ni les licences tierces.

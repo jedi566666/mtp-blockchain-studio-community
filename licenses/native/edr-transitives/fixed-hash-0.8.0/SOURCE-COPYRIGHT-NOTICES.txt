@@ -1,0 +1,71 @@
+fixed-hash-0.8.0/benches/cmp.rs
+// Copyright 2020 Parity Technologies
+//
+// Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
+// http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
+// <LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
+// option. This file may not be copied, modified, or distributed
+// except according to those terms.
+
+//! Benchmarks for fixed-hash cmp implementation.
+
+fixed-hash-0.8.0/src/hash.rs
+// Copyright 2020 Parity Technologies
+//
+// Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
+// http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
+// <LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
+// option. This file may not be copied, modified, or distributed
+// except according to those terms.
+
+/// Construct a fixed-size hash type.
+///
+/// # Examples
+///
+/// Create a public unformatted hash type with 32 bytes size.
+///
+/// ```
+/// use fixed_hash::construct_fixed_hash;
+///
+/// construct_fixed_hash!{ pub struct H256(32); }
+/// assert_eq!(std::mem::size_of::<H256>(), 32);
+/// ```
+///
+/// With additional attributes and doc comments.
+///
+/// ```
+/// use fixed_hash::construct_fixed_hash;
+/// construct_fixed_hash!{
+///     /// My unformatted 160 bytes sized hash type.
+///     #[cfg_attr(feature = "serialize", derive(Serialize, Deserialize))]
+///     pub struct H160(20);
+/// }
+/// assert_eq!(std::mem::size_of::<H160>(), 20);
+/// ```
+///
+/// The visibility modifier is optional and you can create a private hash type.
+///
+/// ```
+/// use fixed_hash::construct_fixed_hash;
+/// construct_fixed_hash!{ struct H512(64); }
+/// assert_eq!(std::mem::size_of::<H512>(), 64);
+/// ```
+#[macro_export(local_inner_macros)]
+
+fixed-hash-0.8.0/src/lib.rs
+// Copyright 2020 Parity Technologies
+//
+// Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
+// http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
+// <LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
+// option. This file may not be copied, modified, or distributed
+// except according to those terms.
+
+fixed-hash-0.8.0/src/tests.rs
+// Copyright 2020 Parity Technologies
+//
+// Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
+// http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
+// <LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
+// option. This file may not be copied, modified, or distributed
+// except according to those terms.

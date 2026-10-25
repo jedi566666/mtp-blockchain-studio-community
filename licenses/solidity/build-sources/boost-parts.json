@@ -1,0 +1,22 @@
+{
+  "original": "boost_1_83_0.tar.bz2",
+  "sha256": "6478edfe2f3305127cffe8caf73ea0176c53769f4bf1585be237eb30798c3b8e",
+  "bytes": 122892751,
+  "parts": [
+    {
+      "file": "boost_1_83_0.tar.bz2.part00",
+      "sha256": "e7e28fe8ece3424b72a0f7bc0d2b7cd4d6a8637cff7b94633deb94455f3efb1e",
+      "bytes": 50331648
+    },
+    {
+      "file": "boost_1_83_0.tar.bz2.part01",
+      "sha256": "766babaf8ba86b83a1035d3ed42169c956e67e82ef25e8880af96352d4ee17af",
+      "bytes": 50331648
+    },
+    {
+      "file": "boost_1_83_0.tar.bz2.part02",
+      "sha256": "833a9b5e82f7b95745a65487642cf7f901935eb321dbe580900f657da3644c1c",
+      "bytes": 22229455
+    }
+  ]
+}

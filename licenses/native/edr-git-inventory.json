@@ -1,0 +1,469 @@
+[
+  {
+    "packages": [
+      "foundry-cheatcodes-spec",
+      "foundry-macros"
+    ],
+    "commit": "1c57854462289b2e71ee7654cd6666217ed86ffd",
+    "source": "https://raw.githubusercontent.com/foundry-rs/foundry/1c57854462289b2e71ee7654cd6666217ed86ffd/LICENSE-APACHE",
+    "notice": "licenses/native/git-notices/foundry-rs__foundry/1c57854462289b2e71ee7654cd6666217ed86ffd/LICENSE-APACHE",
+    "sha256": "5c7f173199fd7fb3cc83d86d24f3541e8ae0cb8c16e912ca519ed6a1435bd8f3"
+  },
+  {
+    "packages": [
+      "foundry-cheatcodes-spec",
+      "foundry-macros"
+    ],
+    "commit": "1c57854462289b2e71ee7654cd6666217ed86ffd",
+    "source": "https://raw.githubusercontent.com/foundry-rs/foundry/1c57854462289b2e71ee7654cd6666217ed86ffd/LICENSE-MIT",
+    "notice": "licenses/native/git-notices/foundry-rs__foundry/1c57854462289b2e71ee7654cd6666217ed86ffd/LICENSE-MIT",
+    "sha256": "a0ccf03ff91b5d7e23800026051ddc61fefdbd6a832b4ad253d2aa9d647c78e3"
+  },
+  {
+    "packages": [
+      "foundry-fork-db"
+    ],
+    "commit": "78e5b57f86986eabd969a5fdf238b8159f7086fd",
+    "source": "https://raw.githubusercontent.com/foundry-rs/foundry-core/78e5b57f86986eabd969a5fdf238b8159f7086fd/LICENSE-APACHE",
+    "notice": "licenses/native/git-notices/foundry-rs__foundry-core/78e5b57f86986eabd969a5fdf238b8159f7086fd/LICENSE-APACHE",
+    "sha256": "5c7f173199fd7fb3cc83d86d24f3541e8ae0cb8c16e912ca519ed6a1435bd8f3"
+  },
+  {
+    "packages": [
+      "foundry-fork-db"
+    ],
+    "commit": "78e5b57f86986eabd969a5fdf238b8159f7086fd",
+    "source": "https://raw.githubusercontent.com/foundry-rs/foundry-core/78e5b57f86986eabd969a5fdf238b8159f7086fd/LICENSE-MIT",
+    "notice": "licenses/native/git-notices/foundry-rs__foundry-core/78e5b57f86986eabd969a5fdf238b8159f7086fd/LICENSE-MIT",
+    "sha256": "a0ccf03ff91b5d7e23800026051ddc61fefdbd6a832b4ad253d2aa9d647c78e3"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/bindings/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/bindings/LICENSE",
+    "sha256": "9e99e70203e2347c898564c5c611478f8d6a8d49dcdbf852e4618f7a6875da0c"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/cst/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/cst/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/graph_builder/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/graph_builder/LICENSE",
+    "sha256": "9e99e70203e2347c898564c5c611478f8d6a8d49dcdbf852e4618f7a6875da0c"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/stack_graphs/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/metaslang/stack_graphs/LICENSE",
+    "sha256": "3705e303f20c05a755aea776c0f023b8cbad0386b275b1d575f480a5a003ac47"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/ast/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/ast/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/common/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/common/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/cst/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/cst/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/ir/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/ir/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/parser/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/parser/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/semantic/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/semantic/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/slang_solidity/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity-v2/outputs/cargo/slang_solidity/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/cargo/cli/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/cargo/cli/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/cargo/crate/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/cargo/crate/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "metaslang_bindings",
+      "metaslang_cst",
+      "metaslang_graph_builder",
+      "metaslang_stack_graphs",
+      "slang_solidity"
+    ],
+    "commit": "9c5a234eb2da64243f0c46202c1780236321a2bc",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/npm/package/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/9c5a234eb2da64243f0c46202c1780236321a2bc/crates/solidity/outputs/npm/package/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "op-revm"
+    ],
+    "commit": "adafe7b88e1514b829cf07de5f1191e6d22867da",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/op-revm/adafe7b88e1514b829cf07de5f1191e6d22867da/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__op-revm/adafe7b88e1514b829cf07de5f1191e6d22867da/LICENSE",
+    "sha256": "8946bedbf7b19245da61f429ac90b03dd6b6c69e1e2b98988aa1793958c54e2f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/bindings/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/bindings/LICENSE",
+    "sha256": "9e99e70203e2347c898564c5c611478f8d6a8d49dcdbf852e4618f7a6875da0c"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/cst/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/cst/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/graph_builder/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/graph_builder/LICENSE",
+    "sha256": "9e99e70203e2347c898564c5c611478f8d6a8d49dcdbf852e4618f7a6875da0c"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/stack_graphs/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/metaslang/stack_graphs/LICENSE",
+    "sha256": "3705e303f20c05a755aea776c0f023b8cbad0386b275b1d575f480a5a003ac47"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/ast/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/ast/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/common/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/common/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/cst/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/cst/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/ir/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/ir/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/parser/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/parser/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/semantic/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/semantic/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/slang_solidity/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity-v2/outputs/cargo/slang_solidity/LICENSE",
+    "sha256": "3981d1c0fd938d7d9c00a5111c9b49a328c2d18dd6af0f81cdcacd1137bc6e0f"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/cargo/cli/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/cargo/cli/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/cargo/crate/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/cargo/crate/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  },
+  {
+    "packages": [
+      "slang_solidity_v2",
+      "slang_solidity_v2_ast",
+      "slang_solidity_v2_common",
+      "slang_solidity_v2_cst",
+      "slang_solidity_v2_ir",
+      "slang_solidity_v2_parser",
+      "slang_solidity_v2_semantic"
+    ],
+    "commit": "84c5a027c143374d2f5c6cf492c771711f38db6c",
+    "source": "https://raw.githubusercontent.com/NomicFoundation/slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/npm/package/LICENSE",
+    "notice": "licenses/native/git-notices/NomicFoundation__slang/84c5a027c143374d2f5c6cf492c771711f38db6c/crates/solidity/outputs/npm/package/LICENSE",
+    "sha256": "8f2ba20859abf4b36a43772a9764cf307b89dfe9a813bc59bcf900f66304dc67"
+  }
+]

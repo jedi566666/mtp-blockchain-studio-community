@@ -1,0 +1,23 @@
+[
+  {
+    "path": "node_modules/@nomicfoundation/edr-win32-x64-msvc/edr.win32-x64-msvc.node",
+    "bytes": 28523008,
+    "sha256": "8d74723f45accb64bd3524f4b6f910c01dc4fa18c380a457907cc326f55fc813",
+    "package": "@nomicfoundation/edr-win32-x64-msvc",
+    "version": "0.24.0",
+    "licenseDeclared": "MIT",
+    "nativeTransitivesFullyReviewed": false,
+    "noticeReview": "Official runtime notices plus documented Windows source dependency resolution; no symbol-level binary audit"
+  },
+  {
+    "path": "runtime/node.exe",
+    "bytes": 92825416,
+    "sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
+    "package": "Node.js",
+    "version": "24.19.0",
+    "licenseDeclared": "See Node-LICENSE.txt",
+    "nativeTransitivesFullyReviewed": false,
+    "notice": "Node-LICENSE.txt: runtime et notices tierces officielles",
+    "noticeReview": "Official runtime notices plus documented Windows source dependency resolution; no symbol-level binary audit"
+  }
+]
