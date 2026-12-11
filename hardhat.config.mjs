@@ -1,1 +1,0 @@
-export default {solidity:'0.8.30',networks:{local:{type:'edr-simulated',chainType:'l1',chainId:2026102502,hardfork:'shanghai',initialDate:'2026-10-25T00:00:00Z',accounts:[],mining:{auto:true},allowUnlimitedContractSize:false,throwOnTransactionFailures:true,throwOnCallFailures:true}}};

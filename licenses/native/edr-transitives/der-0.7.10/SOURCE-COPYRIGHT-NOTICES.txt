@@ -1,4 +1,0 @@
-der-0.7.10/src/datetime.rs
-// Adapted from the `humantime` crate.
-// Copyright (c) 2016 The humantime Developers
-// Released under the MIT OR Apache 2.0 licenses
