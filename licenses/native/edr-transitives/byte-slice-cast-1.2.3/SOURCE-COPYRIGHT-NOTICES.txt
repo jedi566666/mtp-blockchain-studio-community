@@ -1,4 +1,0 @@
-byte-slice-cast-1.2.3/src/lib.rs
-// Copyright (C) 2017,2018 Sebastian Dröge <sebastian@centricular.com>
-//
-// Licensed under the MIT license, see the LICENSE file or <http://opensource.org/licenses/MIT>
